@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reverse a Number</title>
+</head>
+<body>
+    <center>
+    <h2>Reverse a Number</h2>
+    <input type="number" id="numberInput" placeholder="Enter a number">
+    <button onclick="reverseNumber()">Reverse</button>
+    <p id="result"></p>
+
+    <script>
+        function reverseNumber() {
+            var num = document.getElementById('numberInput').value;
+            var reversed = num.split('').reverse().join('');
+            document.getElementById('result').textContent = "Reversed: " + reversed;
+        }
+    </script>
+    </center>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Swap Two Numbers</title>
+</head>
+<body>
+    <center>
+    <h2>Swap Two Numbers</h2>
+    <label>First Number: <input type="number" id="num1"></label><br><br>
+    <label>Second Number: <input type="number" id="num2"></label><br><br>
+    <button onclick="swapNumbers()">Swap</button>
+    <p id="result"></p>
+
+    <script>
+        function swapNumbers() {
+            let a = document.getElementById('num1').value;
+            let b = document.getElementById('num2').value;
+
+            // Convert input values to numbers
+            a = Number(a);
+            b = Number(b);
+
+            // Swap using a temporary variable
+            let temp = a;
+            a = b;
+            b = temp;
+
+            document.getElementById('result').innerText =
+                `After swapping: First Number = ${a}, Second Number = ${b}`;
+        }
+    </script>
+    </center>
+</body>
+</html>
+        

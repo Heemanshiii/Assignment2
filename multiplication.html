@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiplication Table</title>
+</head>
+<body>
+    <center>
+    <h2>Multiplication Table Generator</h2>
+    <label>Enter a number: <input type="number" id="number" min="1"></label>
+    <button onclick="printTable()">Generate Table</button>
+    <div id="table"></div>
+    <script>
+        function printTable() {
+            var num = document.getElementById('number').value;
+            var table = '';
+            for (var i = 1; i <= 10; i++) {
+                table += num + ' x ' + i + ' = ' + (num * i) + '<br>';
+            }
+            document.getElementById('table').innerHTML = table;
+        }
+    </script>
+    </center>
+</body>
+</html>
